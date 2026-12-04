@@ -45,6 +45,16 @@ with wrap-around, which covers both modes. Any wrong entry marks the
 whole task wrong (`results`), but the student retries until the task is
 solved. A star is earned only if the first try was clean.
 
+**Nikolaus mode** is a separate game for learning a poem by heart
+(`nikolaus.html` / `nikolaus.js` / `nikolaus.css`, which builds on
+`style.css`). The only link to it is the 🎅 easter egg peeking from the
+bottom of the math menu card. The poem lives in `POEM` (picture cue +
+text per line, `[key words]` can be blanked out, the last one of a line is
+its rhyme word). Each stanza has a path of activities that take away one
+cue after the other (listen → rhyme words → order → gaps → recite). Best
+results are kept in `localStorage`, and lines are read aloud via
+`speechSynthesis`.
+
 **Adding an exercise mode** touches three places: a `make…Task()`
 generator returning the task model, a case in `makeTask()`, and a menu
 button in `index.html` (plus its `.menu-btn.…` color in `style.css`).

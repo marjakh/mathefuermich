@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nikolaus-Gedicht</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="nikolaus.css">
+</head>
+<body>
+
+<div class="card">
+  <!-- Stanza overview -->
+  <div id="screen-map">
+    <button class="home-btn" onclick="location.href='index.html'" title="Zurück zum Mathe-Spiel">🏠</button>
+    <h1>🎅 Nikolaus-Gedicht</h1>
+    <p class="subtitle">Welche Strophe möchtest du üben?</p>
+    <div id="stanza-list"></div>
+    <details class="parents">
+      <summary>ℹ️ Tipps für Eltern</summary>
+      <ul>
+        <li>Lieber jeden Tag 5–10 Minuten als einmal lange. Am nächsten
+          Tag zuerst die schon gelernten Strophen wiederholen.</li>
+        <li>Eine Strophe nach der anderen, die Schritte der Reihe nach:
+          vom Anhören und Nachsprechen bis zum freien Aufsagen.</li>
+        <li>Immer laut sprechen! Bewegungen helfen beim Merken: Sack
+          tragen, Stiefel ausziehen, gähnen, winken …</li>
+        <li>Reden Sie über den Inhalt: Was passiert in jeder Strophe?
+          Wer sein Bild im Kopf hat, merkt sich die Zeilen leichter.</li>
+        <li>Sitzt eine neue Strophe, das Gedicht immer von Anfang an bis
+          dorthin aufsagen („Das ganze Gedicht“).</li>
+        <li>Vorgelesen wird mit der Sprachausgabe des Browsers. Falls
+          es stumm bleibt, lesen Sie selbst vor.</li>
+      </ul>
+    </details>
+  </div>
+
+  <!-- Learning steps of one stanza (or the whole poem) -->
+  <div id="screen-path" class="hidden">
+    <button class="home-btn" onclick="showMap()" title="Zur Übersicht">⬅️</button>
+    <h1 id="path-title"></h1>
+    <div class="path-pics" id="path-pics"></div>
+    <div id="activity-list"></div>
+  </div>
+
+  <!-- One activity -->
+  <div id="screen-play" class="hidden">
+    <button class="home-btn" onclick="showPath()" title="Zurück">⬅️</button>
+    <div class="progress" id="progress"></div>
+    <div class="poem" id="play-area"></div>
+    <div class="feedback" id="feedback"></div>
+    <div id="controls"></div>
+  </div>
+
+  <!-- Result -->
+  <div id="screen-done" class="hidden">
+    <h1>Super gemacht!</h1>
+    <div class="big-emoji" id="done-emoji"></div>
+    <p class="subtitle" id="done-text"></p>
+    <div id="done-buttons"></div>
+  </div>
+</div>
+
+<script src="nikolaus.js"></script>
+
+</body>
+</html>
