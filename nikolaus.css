@@ -151,3 +151,7 @@ h1 {
 }
 .order-card .pic { flex: none; font-size: 1.5rem; }
 .order-card.error { border-color: #e53935; background: #ffebee; }
+
+/* Recite hint: first letters with underscores; without extra spacing
+   the words run together into one long line. */
+.first-letters { word-spacing: 0.8em; }

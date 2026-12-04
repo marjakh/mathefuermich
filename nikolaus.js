@@ -440,7 +440,7 @@ function renderRecite() {
   const cur = steps[stepIndex].line;
   for (const line of stanzaSoFar(cur)) {
     const shown = line !== cur ? lineText(line)
-      : [' … ', firstLetters(lineText(line)), lineText(line)][hintLevel];
+      : [' … ', el('span', 'first-letters', firstLetters(lineText(line))), lineText(line)][hintLevel];
     $('play-area').appendChild(poemLine(line, shown, line === cur));
   }
   $('feedback').textContent = hintLevel ? '' : '🎤 Sag die Zeile auf!';
