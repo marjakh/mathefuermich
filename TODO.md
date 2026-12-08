@@ -18,3 +18,23 @@ New exercise categories to add:
    pick all even ones? something else?
 8. **The clock** — full hours and half hours, many different exercise
    types (read the clock, set the clock, …).
+
+## Poem mode (next poem)
+
+A poem-learning game existed for the Nikolaus poem (removed after
+Nikolaus; restore it from commit `5fd1ec6`: `nikolaus.html`,
+`nikolaus.js`, `nikolaus.css`, plus the 🎅 easter egg in `index.html` /
+`style.css`). Per stanza it went listen → rhyme words → line order →
+gaps → recite from pictures, then the same for the whole poem.
+
+What was missing: learning the **whole poem in sequence**. Each stanza
+was learned well, but to start a stanza the child needed one cue word
+for its theme (e.g. "Tragen", "Stiefel", "müde", "winken"). For the next
+poem:
+
+- Give each stanza one theme cue (a word + picture), and show it in the
+  whole-poem steps.
+- Add a final exercise for the transitions: after finishing a stanza,
+  "What comes next?": pick the next stanza's cue, then say its first
+  line. Then fade the cue away so the child gets started on each stanza
+  without help, all the way through.

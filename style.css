@@ -73,33 +73,6 @@
   .menu-btn.minus-table { background: #d81b60; }
   .menu-btn.replay      { background: #7b1fa2; }
 
-  /* Easter egg: a Nikolaus hiding below the bottom edge of the menu card,
-     peeking up now and then. Clicking him opens nikolaus.html. */
-  .nikolaus-egg {
-    position: absolute;
-    right: 1.5rem;
-    bottom: 0;
-    width: 3rem;
-    height: 2.4rem;
-    padding: 0;
-    overflow: hidden;
-    background: none;
-    border-radius: 0;
-    font-size: 2.4rem;
-    line-height: 1;
-  }
-  .nikolaus-egg:active { transform: none; }
-  .nikolaus-egg span {
-    display: block;
-    transform: translateY(70%);
-    animation: peek 7s ease-in-out infinite;
-  }
-  .nikolaus-egg:hover span { animation: none; transform: translateY(5%); }
-  @keyframes peek {
-    0%, 70%, 100% { transform: translateY(70%); }
-    76%, 90%      { transform: translateY(5%); }
-  }
-
   .progress {
     display: flex;
     justify-content: center;
